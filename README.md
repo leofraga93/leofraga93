@@ -6,8 +6,11 @@
 </p>
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=leofraga93&show_icons=true&theme=nord&include_commits=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leofraga93&layout=compact&langs_count=7&theme=nord"/>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=leofraga93&theme=dark" alt="GitHub Streak" /></a>
+  <!--
+	<img height="160" src="https://github-readme-stats.vercel.app/api?username=leofraga93&show_icons=true&theme=nord&include_all_commits=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=leofraga93&layout=compact&langs_count=7&theme=nord" alt="Top languages" />
+	-->
 </div>
 
 <h3 align="center">🛠️ Core Technologies:</h3>
